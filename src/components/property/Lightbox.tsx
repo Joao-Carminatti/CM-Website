@@ -85,9 +85,12 @@ export default function Lightbox({
         >
           <div
             key={indice}
-            className="foto-enter relative mx-auto h-full max-w-5xl overflow-hidden rounded-md"
+            className="foto-enter mx-auto flex h-full max-w-6xl flex-col"
           >
-            <FotoView foto={fotos[indice]} sizes="100vw" />
+            <div className="relative min-h-0 flex-1">
+              <FotoView foto={fotos[indice]} sizes="100vw" ajuste="contain" />
+            </div>
+            <p className="text-mist mt-3 text-center text-sm">{fotos[indice].alt}</p>
           </div>
           {total > 1 && (
             <>

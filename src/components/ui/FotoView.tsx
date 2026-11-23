@@ -7,10 +7,13 @@ export function FotoView({
   foto,
   sizes,
   priority = false,
+  ajuste = "cover",
 }: {
   foto: Foto;
   sizes: string;
   priority?: boolean;
+  /** "cover" preenche o quadro (pode cortar bordas); "contain" mostra a imagem inteira. */
+  ajuste?: "cover" | "contain";
 }) {
   if (!foto.src) return <PlaceholderArt foto={foto} />;
   return (
@@ -20,7 +23,7 @@ export function FotoView({
       fill
       sizes={sizes}
       priority={priority}
-      className="object-cover"
+      className={ajuste === "contain" ? "object-contain" : "object-cover"}
     />
   );
 }

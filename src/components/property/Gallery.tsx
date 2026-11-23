@@ -14,11 +14,14 @@ export function Gallery({
   codigo,
   titulo,
   prioridade = true,
+  ajuste = "cover",
 }: {
   fotos: Foto[];
   codigo: string;
   titulo: string;
   prioridade?: boolean;
+  /** "contain" mostra as imagens inteiras, sem cortar (use em plantas e imagens do PDF). */
+  ajuste?: "cover" | "contain";
 }) {
   const [aberta, setAberta] = useState<number | null>(null);
   const [principal, ...demais] = fotos;
@@ -36,6 +39,7 @@ export function Gallery({
             foto={principal}
             sizes="(min-width: 1024px) 48rem, 100vw"
             priority={prioridade}
+            ajuste={ajuste}
           />
           {fotos.length > 1 && (
             <span className="bg-paper text-ink absolute right-3 bottom-3 rounded-sm px-3 py-1.5 text-sm font-medium">
@@ -55,7 +59,11 @@ export function Gallery({
                 aria-label={`Abrir foto ${i + 2} de ${fotos.length}`}
                 className="bg-paper-deep relative block aspect-[4/3] w-full overflow-hidden rounded-md"
               >
-                <FotoView foto={foto} sizes="(min-width: 1024px) 15rem, 33vw" />
+                <FotoView
+                  foto={foto}
+                  sizes="(min-width: 1024px) 15rem, 33vw"
+                  ajuste={ajuste}
+                />
               </button>
             </li>
           ))}

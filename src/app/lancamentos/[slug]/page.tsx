@@ -94,7 +94,12 @@ export default async function LancamentoPage({ params }: Props) {
 
       <div className="page-width grid gap-14 py-14 md:py-20 lg:grid-cols-[1fr_24rem] lg:gap-16">
         <div className="min-w-0 space-y-16">
-          <Gallery fotos={l.fotos} codigo={`lanc-${l.slug}`} titulo={l.nome} />
+           <Gallery
+            fotos={l.fotos}
+            codigo={`lanc-${l.slug}`}
+            titulo={l.nome}
+            ajuste="contain"
+          />
 
           <section aria-labelledby="sobre-emp">
             <h2 id="sobre-emp" className="font-display text-2xl">
@@ -151,6 +156,7 @@ export default async function LancamentoPage({ params }: Props) {
                   codigo={`planta-${l.slug}`}
                   titulo={`Plantas de ${l.nome}`}
                   prioridade={false}
+                  ajuste="contain"
                 />
               </div>
             )}
