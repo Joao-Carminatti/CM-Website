@@ -23,7 +23,12 @@ export function QuickContact() {
           >
             Falar no WhatsApp
           </a>
-          <span className="text-stone">{siteConfig.email}</span>
+          <a
+            href={`mailto:${siteConfig.email}`}
+            className="text-stone hover:text-ink underline-offset-4 hover:underline"
+          >
+            {siteConfig.email}
+          </a>
         </div>
       </div>
     </section>

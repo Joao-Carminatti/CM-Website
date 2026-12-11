@@ -11,7 +11,7 @@ const diferenciais = [
 export function About() {
   return (
     <section aria-labelledby="sobre" className="on-dark bg-ink text-paper">
-      <div className="page-width grid items-center gap-12 py-20 md:grid-cols-[0.8fr_1.2fr] md:gap-20 md:py-28">
+      <div className="page-width grid items-center gap-12 pt-20 pb-16 md:grid-cols-[0.8fr_1.2fr] md:gap-20 md:pt-28 md:pb-20">
         {/* Placeholder da foto: substituir por <Image> quando houver foto */}
         <div
           role="img"
@@ -37,12 +37,21 @@ export function About() {
             <span className="text-mist">CRECI </span>
             <strong>{siteConfig.creci}</strong>
           </p>
-          <ul className="mt-8 space-y-3">
+          <ul className="border-ink-soft mt-8 divide-y divide-[var(--color-ink-soft)] border-y">
             {diferenciais.map((d) => (
-              <li
-                key={d}
-                className="border-ink-soft border-l-2 border-l-[var(--color-bronze)] pl-4"
-              >
+              <li key={d} className="flex items-start gap-3 py-3">
+                <svg
+                  viewBox="0 0 20 20"
+                  aria-hidden="true"
+                  className="text-bronze mt-1 size-4 shrink-0"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.75"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                >
+                  <path d="M4 10.5l4 4 8-9" />
+                </svg>
                 {d}
               </li>
             ))}

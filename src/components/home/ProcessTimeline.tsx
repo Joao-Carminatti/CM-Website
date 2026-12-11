@@ -34,13 +34,17 @@ const etapas = [
  */
 export function ProcessTimeline() {
   return (
-    <section aria-labelledby="como-funciona" className="page-width py-20 md:py-28">
+    <section
+      aria-labelledby="como-funciona"
+      className="page-width grid gap-14 py-20 md:py-28 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20"
+    >
       <SectionHeading
         id="como-funciona"
         title="Como funciona a compra, passo a passo"
         intro="Do primeiro contato às chaves, você sabe em que etapa está e qual é a próxima."
+        className="lg:sticky lg:top-28 lg:self-start"
       />
-      <ol className="relative mt-14 max-w-2xl">
+      <ol className="relative max-w-2xl">
         <span
           aria-hidden="true"
           className="bg-line absolute top-2 bottom-2 left-[1.0625rem] w-px"

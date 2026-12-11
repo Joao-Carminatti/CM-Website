@@ -44,10 +44,14 @@ export function FeaturedLaunches({ lancamentos }: { lancamentos: Lancamento[] })
             Ver todos os lançamentos
           </Link>
         </div>
-        <ul className="mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-3">
+        <ul
+          className={`mt-12 grid gap-x-8 gap-y-12 sm:grid-cols-2 ${
+            lancamentos.length >= 3 ? "lg:grid-cols-3" : "lg:gap-x-12"
+          }`}
+        >
           {lancamentos.map((l) => (
             <li key={l.slug}>
-              <LancamentoCard lancamento={l} />
+              <LancamentoCard lancamento={l} destaque={lancamentos.length < 3} />
             </li>
           ))}
         </ul>

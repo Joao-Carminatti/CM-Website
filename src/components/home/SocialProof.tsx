@@ -9,13 +9,12 @@ export function SocialProof() {
   if (depoimentos.length === 0 && indicadores.length === 0) return null;
   return (
     <section aria-labelledby="prova-social" className="on-dark bg-ink text-paper">
-      <div className="page-width mx-auto max-w-5xl py-20 text-center md:py-28">
-        <h2
-          id="prova-social"
-          className="text-mist text-xs font-medium tracking-[0.3em] uppercase md:text-sm"
-        >
-          O que dizem os clientes
-        </h2>
+      <div className="page-width mx-auto max-w-5xl pb-20 text-center md:pb-28">
+        <div className="border-ink-soft border-t pt-16 md:pt-20">
+          <h2 id="prova-social" className="text-bronze font-display text-2xl md:text-3xl">
+            Quem já comprou e vendeu com o Cleiton
+          </h2>
+        </div>
 
         {depoimentos.length > 0 && (
           <div className="mt-10 md:mt-14">

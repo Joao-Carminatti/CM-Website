@@ -29,32 +29,41 @@ const perguntas = [
 
 export function Faq() {
   return (
-    <section aria-labelledby="faq" className="page-width py-20 md:py-28">
-      <SectionHeading id="faq" title="Perguntas frequentes sobre comprar um imóvel" />
-      <div className="border-line mt-12 max-w-3xl divide-y border-y">
-        {perguntas.map((item) => (
-          <details key={item.p} className="group py-5">
-            <summary className="font-display flex min-h-11 cursor-pointer list-none items-center justify-between gap-6 text-xl [&::-webkit-details-marker]:hidden">
-              {item.p}
-              <svg
-                viewBox="0 0 20 20"
-                aria-hidden="true"
-                className="size-5 shrink-0 transition-transform group-open:rotate-45"
-                fill="none"
-                stroke="currentColor"
-                strokeWidth="1.5"
-              >
-                <path d="M10 3v14M3 10h14" />
-              </svg>
-            </summary>
-            <p className="text-stone mt-3 max-w-2xl">{item.r}</p>
-          </details>
-        ))}
+    <section
+      aria-labelledby="faq"
+      className="page-width grid gap-12 py-20 md:py-28 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20"
+    >
+      <SectionHeading
+        id="faq"
+        title="Perguntas frequentes sobre comprar um imóvel"
+        className="lg:sticky lg:top-28 lg:self-start"
+      />
+      <div>
+        <div className="border-line divide-y border-y">
+          {perguntas.map((item) => (
+            <details key={item.p} className="group py-5">
+              <summary className="font-display flex min-h-11 cursor-pointer list-none items-center justify-between gap-6 text-xl [&::-webkit-details-marker]:hidden">
+                {item.p}
+                <svg
+                  viewBox="0 0 20 20"
+                  aria-hidden="true"
+                  className="size-5 shrink-0 transition-transform group-open:rotate-45"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                >
+                  <path d="M10 3v14M3 10h14" />
+                </svg>
+              </summary>
+              <p className="text-stone mt-3 max-w-2xl">{item.r}</p>
+            </details>
+          ))}
+        </div>
+        <p className="text-stone mt-6 text-sm">
+          Respostas gerais, sem caráter de aconselhamento jurídico ou financeiro. Cada
+          caso tem particularidades.
+        </p>
       </div>
-      <p className="text-stone mt-6 max-w-3xl text-sm">
-        Respostas gerais, sem caráter de aconselhamento jurídico ou financeiro. Cada caso
-        tem particularidades.
-      </p>
     </section>
   );
 }

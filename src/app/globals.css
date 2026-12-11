@@ -46,6 +46,24 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+p,
+li,
+blockquote {
+  text-wrap: pretty;
+}
+input,
+textarea {
+  caret-color: var(--color-bronze-deep);
+}
+html {
+  scrollbar-color: var(--color-stone) var(--color-paper-deep);
+}
+
 ::selection {
   background: var(--color-bronze);
   color: var(--color-ink);

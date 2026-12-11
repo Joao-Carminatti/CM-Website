@@ -33,12 +33,12 @@ export default async function Home() {
     <>
       <JsonLd data={schemaCorretor()} />
       <Hero locais={locais} />
-      <FeaturedProperties imoveis={destaques} />
       <FeaturedLaunches lancamentos={lancamentos} />
+      <FeaturedProperties imoveis={destaques} />
       <ProcessTimeline />
       <About />
-      <SellBanner />
       <SocialProof />
+      <SellBanner />
       <Faq />
       <QuickContact />
     </>

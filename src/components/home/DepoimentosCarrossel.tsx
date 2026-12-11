@@ -105,8 +105,8 @@ export function DepoimentosCarrossel({ itens }: { itens: Depoimento[] }) {
               <blockquote className="font-display text-2xl leading-snug font-light text-balance md:text-3xl lg:text-4xl">
                 “{comDestaque(d.texto, d.destaque)}”
               </blockquote>
-              <figcaption className="text-mist text-sm tracking-[0.18em] md:text-base">
-                {d.nome}
+              <figcaption className="text-mist text-sm md:text-base">
+                <span className="text-paper font-medium">{d.nome}</span>
                 {d.contexto && ` · ${d.contexto}`}
               </figcaption>
             </figure>

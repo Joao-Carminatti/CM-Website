@@ -74,7 +74,7 @@ export function Hero({ locais }: { locais: string[] }) {
       {!comFoto && <SkylineDraw />}
 
       <div className="page-width relative pt-16 pb-44 md:pt-24 md:pb-60">
-        <h1 className="font-display max-w-3xl text-[2.6rem] leading-[1.08] font-medium tracking-tight sm:text-6xl lg:text-7xl">
+        <h1 className="font-display max-w-3xl text-[2.15rem] leading-[1.08] font-medium tracking-tight sm:text-6xl lg:text-7xl">
           {linhas.map((linha, i) => (
             <span key={linha} className="reveal-line">
               <span style={{ "--i": i } as React.CSSProperties}>{linha}</span>
