@@ -13,6 +13,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     "/lancamentos",
     "/vender-seu-imovel",
     "/sobre",
+    "/investir-em-florianopolis",
     "/contato",
     "/politica-de-privacidade",
     "/termos",

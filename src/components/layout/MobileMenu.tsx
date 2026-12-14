@@ -22,7 +22,7 @@ export function MobileMenu({ whatsappHref }: { whatsappHref: string }) {
   }, [aberto]);
 
   return (
-    <div className="lg:hidden">
+    <div className="xl:hidden">
       <button
         ref={botao}
         type="button"

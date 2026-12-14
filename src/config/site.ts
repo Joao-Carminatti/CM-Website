@@ -45,6 +45,7 @@ export const navegacao = [
   { href: "/imoveis", rotulo: "Imóveis à venda" },
   { href: "/lancamentos", rotulo: "Lançamentos" },
   { href: "/vender-seu-imovel", rotulo: "Vender meu imóvel" },
+  { href: "/investir-em-florianopolis", rotulo: "Investir em Floripa" },
   { href: "/sobre", rotulo: "Sobre" },
   { href: "/contato", rotulo: "Contato" },
 ] as const;

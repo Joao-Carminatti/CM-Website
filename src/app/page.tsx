@@ -8,6 +8,7 @@ import {
   FeaturedLaunches,
   FeaturedProperties,
 } from "@/components/home/FeaturedProperties";
+import { InvestirFloripa } from "@/components/home/InvestirFloripa";
 import { ProcessTimeline } from "@/components/home/ProcessTimeline";
 import { About } from "@/components/home/About";
 import { SocialProof } from "@/components/home/SocialProof";
@@ -35,6 +36,7 @@ export default async function Home() {
       <Hero locais={locais} />
       <FeaturedLaunches lancamentos={lancamentos} />
       <FeaturedProperties imoveis={destaques} />
+      <InvestirFloripa />
       <ProcessTimeline />
       <About />
       <SocialProof />

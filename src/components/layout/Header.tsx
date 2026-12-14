@@ -14,13 +14,13 @@ export function Header() {
           <Wordmark />
         </Link>
 
-        <nav aria-label="Principal" className="hidden lg:block">
+        <nav aria-label="Principal" className="hidden xl:block">
           <ul className="flex items-center gap-8 text-[0.95rem]">
             {navegacao.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
-                  className="hover:text-bronze-deep py-2 transition-colors"
+                  className="hover:text-bronze-deep py-2 whitespace-nowrap transition-colors"
                 >
                   {item.rotulo}
                 </Link>
@@ -34,7 +34,7 @@ export function Header() {
           href={whatsappHref}
           target="_blank"
           rel="noopener noreferrer"
-          className="bg-ink text-paper hover:bg-ink-soft hidden h-11 items-center rounded-md px-5 text-sm font-medium transition-colors lg:inline-flex"
+          className="bg-ink text-paper hover:bg-ink-soft hidden h-11 items-center rounded-md px-5 text-sm font-medium transition-colors xl:inline-flex"
         >
           Falar no WhatsApp
         </a>
