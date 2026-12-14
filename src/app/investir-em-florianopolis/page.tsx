@@ -116,40 +116,46 @@ export default function InvestirPage() {
         <h2 id="tabela" className="font-display text-3xl">
           Os números
         </h2>
-        <div className="mt-6 overflow-x-auto">
-          <table className="w-full min-w-[32rem] text-left tabular-nums">
-            <thead className="text-stone text-sm">
+        <div className="mt-6">
+          <table className="w-full text-left text-sm tabular-nums sm:text-base">
+            <thead className="text-stone text-xs sm:text-sm">
               <tr className="border-line border-b">
                 <th scope="col" className="py-3 pr-4 font-medium">
                   Ano
                 </th>
-                <th scope="col" className="py-3 pr-4 text-right font-medium">
-                  Florianópolis
+                <th scope="col" className="py-3 pr-3 text-right font-medium sm:pr-4">
+                  <span className="sm:hidden">Floripa</span>
+                  <span className="hidden sm:inline">Florianópolis</span>
                 </th>
-                <th scope="col" className="py-3 pr-4 text-right font-medium">
-                  Média nacional
+                <th scope="col" className="py-3 pr-3 text-right font-medium sm:pr-4">
+                  <span className="sm:hidden">Média</span>
+                  <span className="hidden sm:inline">Média nacional</span>
                 </th>
                 <th scope="col" className="py-3 text-right font-medium">
-                  m² em Florianópolis
+                  <span className="sm:hidden">m²</span>
+                  <span className="hidden sm:inline">m² em Florianópolis</span>
                 </th>
               </tr>
             </thead>
             <tbody>
               {valorizacao.map((a) => (
                 <tr key={a.ano} className="border-line border-b">
-                  <th scope="row" className="py-3 pr-4 font-medium">
+                  <th scope="row" className="py-3 pr-3 font-medium sm:pr-4">
                     {a.ano}
                     {a.parcial && (
-                      <span className="text-stone font-normal">
-                        {" "}
-                        (até {referenciaCurta})
-                      </span>
+                      <>
+                        <span className="sm:hidden">*</span>
+                        <span className="text-stone hidden font-normal sm:inline">
+                          {" "}
+                          (até {referenciaCurta})
+                        </span>
+                      </>
                     )}
                   </th>
-                  <td className="py-3 pr-4 text-right font-semibold">
+                  <td className="py-3 pr-3 text-right font-semibold sm:pr-4">
                     {formatPct(a.floripa, 2)}
                   </td>
-                  <td className="text-stone py-3 pr-4 text-right">
+                  <td className="text-stone py-3 pr-3 text-right sm:pr-4">
                     {formatPct(a.media, 2)}
                   </td>
                   <td className="py-3 text-right">{brl(a.precoM2)}</td>
@@ -159,6 +165,7 @@ export default function InvestirPage() {
           </table>
         </div>
         <p className="text-stone mt-4 text-sm">
+          <span className="sm:hidden">* 2026 acumulado até {referenciaCurta}. </span>
           Fonte: {fonteValorizacao} Variação nominal do preço anunciado, sem descontar a
           inflação. Valorização passada não garante valorização futura.
         </p>

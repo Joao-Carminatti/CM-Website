@@ -88,28 +88,30 @@ export function ValorizacaoChart({
         ))}
       </div>
 
-      <table className="sr-only">
-        <caption>Valorização anual do preço de venda de imóveis residenciais</caption>
-        <thead>
-          <tr>
-            <th scope="col">Ano</th>
-            <th scope="col">Florianópolis</th>
-            {comparar && <th scope="col">Média nacional</th>}
-          </tr>
-        </thead>
-        <tbody>
-          {valorizacao.map((a) => (
-            <tr key={a.ano}>
-              <th scope="row">
-                {a.ano}
-                {a.parcial && ` (até ${referenciaCurta})`}
-              </th>
-              <td>{formatPct(a.floripa, 2)}</td>
-              {comparar && <td>{formatPct(a.media, 2)}</td>}
+      <div className="sr-only">
+        <table>
+          <caption>Valorização anual do preço de venda de imóveis residenciais</caption>
+          <thead>
+            <tr>
+              <th scope="col">Ano</th>
+              <th scope="col">Florianópolis</th>
+              {comparar && <th scope="col">Média nacional</th>}
             </tr>
-          ))}
-        </tbody>
-      </table>
+          </thead>
+          <tbody>
+            {valorizacao.map((a) => (
+              <tr key={a.ano}>
+                <th scope="row">
+                  {a.ano}
+                  {a.parcial && ` (até ${referenciaCurta})`}
+                </th>
+                <td>{formatPct(a.floripa, 2)}</td>
+                {comparar && <td>{formatPct(a.media, 2)}</td>}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
 
       <figcaption className={`${t.secundario} mt-4 text-xs leading-relaxed`}>
         * 2026 acumulado até {referenciaCurta}. Fonte: Índice FipeZAP, preço de venda de
